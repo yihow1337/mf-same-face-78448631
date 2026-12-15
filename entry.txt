@@ -1,0 +1,11 @@
+Paste FACE/STYLE/LIGHT verbatim; edit only [slots].
+FACE: Azra Vehl - square jaw, brown eyes 1.2 eye-widths apart, low straight brows, straight nose, round tip, thin top lip, full lower, freckled right cheek, widow's peak, blunt black bob, visible pores.
+STYLE: 50mm film portrait, Portra 400 grain, matte skin, slate+sand+oxblood #6B2230 accent, no neon or bloom.
+LIGHT: 4300K soft key 45° camera-left, 20° high; 6500K rim right jaw; 1:4 ratio; shadows down-right; no fill.
+PROMPT: FACE, [EXPR=level], [WEAR=grey coat], [POSE=3/4 left], [SCENE=plain wall], [CAM=chest-up, eye-level f2.8], STYLE, LIGHT
+3 scenes, slots only:
+1 SCENE=rain-black dock, POSE=glancing back, left shoulder
+2 SCENE=white lab hall, WEAR=oxblood scrubs, CAM=full body f5.6
+3 SCENE=cafe window, EXPR=half-smile, CAM=tight crop
+Reuse: swap FACE alone.
+CHECK, fail=reroll: eye gap 1.2 widths; jaw not tapered; brows low+straight; pores, not wax; nose shadow down-right; rim right jaw only; 3 palette swatches only; 5 fingers.
